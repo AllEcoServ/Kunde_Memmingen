@@ -1,0 +1,16 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Target Location",
+        "description": "Custom point for Grafana Geomap"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [10.313573, 47.724368]
+      }
+    }
+  ]
+}
